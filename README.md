@@ -1,2 +1,34 @@
-# servicenow-training-requests
-ServiceNow training request workflow with cost-based approvals and a reusable enrolment subflow.
+# Training Requests | ServiceNow
+
+I built this application in my ServiceNow Personal Developer Instance to practise
+designing, testing and troubleshooting flows in Workflow Studio.
+
+An employee requests a training course. Courses costing up to €200 go directly
+to enrolment. Above €200, the flow asks the employee’s manager for approval
+and waits for a decision.
+
+## How it works
+
+The `Process training request` flow starts when a Training Request is created.
+It reads the course cost and, when approval is required, looks up the manager
+through the `Requested for` field.
+
+Both the direct and approved paths call the same subflow,
+`Enrol learner in training`. It creates an enrolment task and links it to
+the original request through the `Parent` field. When the task is marked
+`Closed Complete`, the subflow closes the request and adds a work note.
+
+If the manager rejects the request, the flow closes it as `Closed Incomplete`
+and records the decision in the activity history.
+
+## Scenarios tested
+
+| Course cost | Manager decision | Result |
+|---|---|---|
+| €200 | Approval not required | One enrolment task was created. Closing it completed the request. |
+| €201 | Approved | The flow waited for approval, then created one enrolment task. |
+| €201 | Rejected | The request closed as incomplete. No enrolment task was created. |
+
+I tested all three paths by submitting new requests through the form.
+Testing €200 and €201 helped me verify the exact approval threshold.
+Filtering tasks by `Parent` let me check how many tasks each request created.
