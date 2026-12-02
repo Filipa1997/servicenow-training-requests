@@ -21,6 +21,11 @@ the original request through the `Parent` field. When the task is marked
 If the manager rejects the request, the flow closes it as `Closed Incomplete`
 and records the decision in the activity history.
 
+<img width="1738" height="900" alt="Captura de ecrã 2026-12-02 111944" src="https://github.com/user-attachments/assets/dd7b660b-8792-449a-b719-c7ef5b5bb10f" />
+
+Courses costing €200 or less go directly to enrolment. Above €200, the manager’s approval is required. Both paths use the same enrolment subflow.
+
+
 ## Scenarios tested
 
 | Course cost | Manager decision | Result |
