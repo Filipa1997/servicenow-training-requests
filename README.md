@@ -37,3 +37,11 @@ Courses costing €200 or less go directly to enrolment. Above €200, the manag
 I tested all three paths by submitting new requests through the form.
 Testing €200 and €201 helped me verify the exact approval threshold.
 Filtering tasks by `Parent` let me check how many tasks each request created.
+
+The [update sets](./update-sets1/) folder contains the project configuration.
+Apply the update sets in this order:
+
+1. **Foundation and approval** — creates the Training Request table, fields, access controls and initial approval flow.
+2. **Enrolment and fulfilment** — adds the enrolment subflow and updates the main flow to handle approved and rejected requests.
+
+The workflow was tested in the development instance. Installation in a separate instance has not yet been tested.
