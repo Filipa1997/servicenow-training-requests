@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="UTF-8"?><unload unload_date="2026-12-03 10:46:45">
+<sys_remote_update_set action="INSERT_OR_UPDATE">
+<application display_value="Training Requests">003602f9937c17100195f85bdd03d6da</application>
+<application_name>Training Requests</application_name>
+<application_scope>x_2138903_traini_0</application_scope>
+<application_version>1.0.0</application_version>
+<collisions/>
+<commit_date/>
+<deleted/>
+<description>Dashboard and data visualizations for monitoring active training requests and approval outcomes.</description>
+<inserted/>
+<name>Training Requests - Phase 3 - Analytics Dashboard 2</name>
+<origin_sys_id/>
+<parent display_value=""/>
+<release_date/>
+<remote_base_update_set display_value=""/>
+<remote_parent_id/>
+<remote_sys_id>4c4b90b39374d7100195f85bdd03d622</remote_sys_id>
+<state>loaded</state>
+<summary/>
+<sys_class_name>sys_remote_update_set</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 10:46:44</sys_created_on>
+<sys_id>bdf8643f93b4d7100195f85bdd03d647</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 10:46:44</sys_updated_on>
+<update_set display_value=""/>
+<update_source display_value=""/>
+<updated/>
+</sys_remote_update_set>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Training Requests">003602f9937c17100195f85bdd03d6da</application>
+<category>customer</category>
+<comments/>
+<name>par_dashboard_visibility_b85d10b79374d7100195f85bdd03d634</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_visibility"><par_dashboard_visibility action="INSERT_OR_UPDATE"><dashboard display_value="Training Requests Dashboard">f85ddc779374d7100195f85bdd03d6d7</dashboard><experience display_value="Platform Analytics">08c73d60537101100834ddeeff7b1287</experience><sys_class_name>par_dashboard_visibility</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-03 09:55:53</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>b85d10b79374d7100195f85bdd03d634</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Training Requests" source="x_2138903_traini_0">003602f9937c17100195f85bdd03d6da</sys_package><sys_policy/><sys_scope display_value="Training Requests">003602f9937c17100195f85bdd03d6da</sys_scope><sys_update_name>par_dashboard_visibility_b85d10b79374d7100195f85bdd03d634</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-03 09:55:53</sys_updated_on></par_dashboard_visibility></record_update>]]></payload>
+<payload_hash>1278431646</payload_hash>
+<remote_update_set display_value="Training Requests - Phase 3 - Analytics Dashboard 2">bdf8643f93b4d7100195f85bdd03d647</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 10:46:44</sys_created_on>
+<sys_id>31f8643f93b4d7100195f85bdd03d64a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a23b806a2b0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 10:46:44</sys_updated_on>
+<table/>
+<target_name/>
+<type>PAR Dashboard Visibility</type>
+<update_domain>global</update_domain>
+<update_guid>4c3860fb44b4d71002da8458080026a4</update_guid>
+<update_guid_history>4c3860fb44b4d71002da8458080026a4:1278431646,345d10b7b374d7100f6a3d71e35f6838:1278431646</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Training Requests">003602f9937c17100195f85bdd03d6da</application>
+<category>customer</category>
+<comments/>
+<name>sys_metadata_link_483860fb93b4d7100195f85bdd03d6a6</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_metadata_link"&gt;&lt;sys_metadata_link action="INSERT_OR_UPDATE"&gt;&lt;directory&gt;update&lt;/directory&gt;&lt;documentkey&gt;b05d10b79374d7100195f85bdd03d616&lt;/documentkey&gt;&lt;payload&gt;&lt;![CDATA[&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="par_dashboard_user_metadata"&gt;&lt;par_dashboard_user_metadata action="INSERT_OR_UPDATE"&gt;&lt;background_color/&gt;&lt;cache_expiration_time&gt;24&lt;/cache_expiration_time&gt;&lt;card_bg_image/&gt;&lt;created_by_user display_value="System Administrator"&gt;6816f79cc0a8016401c5a33be04be441&lt;/created_by_user&gt;&lt;created_on&gt;2026-12-03 09:55:53&lt;/created_on&gt;&lt;dashboard display_value="Training Requests Dashboard"&gt;f85ddc779374d7100195f85bdd03d6d7&lt;/dashboard&gt;&lt;edit_locked/&gt;&lt;enable_data_cache&gt;false&lt;/enable_data_cache&gt;&lt;include_custom_insights&gt;true&lt;/include_custom_insights&gt;&lt;include_insight_sentiment&gt;true&lt;/include_insight_sentiment&gt;&lt;include_key_contributors&gt;true&lt;/include_key_contributors&gt;&lt;include_kpi_signals&gt;true&lt;/include_kpi_signals&gt;&lt;include_predictive_target&gt;true&lt;/include_predictive_target&gt;&lt;include_predictive_thresholds&gt;true&lt;/include_predictive_thresholds&gt;&lt;include_process_mining&gt;true&lt;/include_process_mining&gt;&lt;include_severity&gt;true&lt;/include_severity&gt;&lt;include_target&gt;true&lt;/include_target&gt;&lt;include_thresholds&gt;true&lt;/include_thresholds&gt;&lt;include_trends&gt;true&lt;/include_trends&gt;&lt;include_widget_notification&gt;true&lt;/include_widget_notification&gt;&lt;last_deactivated_on/&gt;&lt;last_updated_on&gt;2026-12-03 10:35:17&lt;/last_updated_on&gt;&lt;po_project_id_list&gt;[]&lt;/po_project_id_list&gt;&lt;refresh_information&gt;false&lt;/refresh_information&gt;&lt;refresh_interval&gt;-1&lt;/refresh_interval&gt;&lt;requested_by_user/&gt;&lt;schedule_repetition&gt;false&lt;/schedule_repetition&gt;&lt;show_ai_insights_panel&gt;true&lt;/show_ai_insights_panel&gt;&lt;show_ai_summary&gt;true&lt;/show_ai_summary&gt;&lt;show_insights_panel&gt;true&lt;/show_insights_panel&gt;&lt;sys_class_name&gt;par_dashboard_user_metadata&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-03 09:55:53&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;b05d10b79374d7100195f85bdd03d616&lt;/sys_id&gt;&lt;sys_mod_count&gt;7&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Training Requests" source="x_2138903_traini_0"&gt;003602f9937c17100195f85bdd03d6da&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Training Requests"&gt;003602f9937c17100195f85bdd03d6da&lt;/sys_scope&gt;&lt;sys_update_name&gt;par_dashboard_user_metadata_b05d10b79374d7100195f85bdd03d616&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-03 10:35:19&lt;/sys_updated_on&gt;&lt;updated_by_user display_value="System Administrator"&gt;6816f79cc0a8016401c5a33be04be441&lt;/updated_by_user&gt;&lt;use_custom_tab_colors&gt;false&lt;/use_custom_tab_colors&gt;&lt;widgets_margin&gt;$now-global-space--sm&lt;/widgets_margin&gt;&lt;/par_dashboard_user_metadata&gt;&lt;/record_update&gt;]]&gt;&lt;/payload&gt;&lt;sys_class_name&gt;sys_metadata_link&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-03 10:43:21&lt;/sys_created_on&gt;&lt;sys_id&gt;483860fb93b4d7100195f85bdd03d6a6&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package display_value="Training Requests" source="x_2138903_traini_0"&gt;003602f9937c17100195f85bdd03d6da&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Training Requests"&gt;003602f9937c17100195f85bdd03d6da&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_metadata_link_483860fb93b4d7100195f85bdd03d6a6&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-03 10:43:21&lt;/sys_updated_on&gt;&lt;tablename&gt;par_dashboard_user_metadata&lt;/tablename&gt;&lt;/sys_metadata_link&gt;&lt;/record_update&gt;</payload>
+<payload_hash>1889432463</payload_hash>
+<remote_update_set display_value="Training Requests - Phase 3 - Analytics Dashboard 2">bdf8643f93b4d7100195f85bdd03d647</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 10:46:44</sys_created_on>
+<sys_id>35f8643f93b4d7100195f85bdd03d64b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a23b806a740000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 10:46:44</sys_updated_on>
+<table/>
+<target_name/>
+<type>Metadata Snapshot</type>
+<update_domain>global</update_domain>
+<update_guid>dc3860fb58b4d7105f20e6fdef796cab</update_guid>
+<update_guid_history>dc3860fb58b4d7105f20e6fdef796cab:1889432463,103860fb86b4d710604003e5c23ecea9:1889432463</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Training Requests">003602f9937c17100195f85bdd03d6da</application>
+<category>customer</category>
+<comments/>
+<name>par_dashboard_canvas_f05d10b79374d7100195f85bdd03d625</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_canvas"><par_dashboard_canvas action="INSERT_OR_UPDATE"><dashboard display_value="Training Requests Dashboard">f85ddc779374d7100195f85bdd03d6d7</dashboard><dashboard_tab/><layout>[]</layout><sys_class_name>par_dashboard_canvas</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-03 09:55:53</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>f05d10b79374d7100195f85bdd03d625</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Training Requests" source="x_2138903_traini_0">003602f9937c17100195f85bdd03d6da</sys_package><sys_policy/><sys_scope display_value="Training Requests">003602f9937c17100195f85bdd03d6da</sys_scope><sys_update_name>par_dashboard_canvas_f05d10b79374d7100195f85bdd03d625</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-03 09:55:53</sys_updated_on></par_dashboard_canvas></record_update>]]></payload>
+<payload_hash>700603974</payload_hash>
+<remote_update_set display_value="Training Requests - Phase 3 - Analytics Dashboard 2">bdf8643f93b4d7100195f85bdd03d647</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 10:46:44</sys_created_on>
+<sys_id>71f8643f93b4d7100195f85bdd03d649</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a23b806a160000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 10:46:44</sys_updated_on>
+<table/>
+<target_name/>
+<type>PAR Dashboard Page Canvas</type>
+<update_domain>global</update_domain>
+<update_guid>403860fb90b4d710002bded61c0903a2</update_guid>
+<update_guid_history>403860fb90b4d710002bded61c0903a2:700603974,b85d10b77474d710ee165372d6699428:700603974</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Training Requests">003602f9937c17100195f85bdd03d6da</application>
+<category>customer</category>
+<comments/>
+<name>par_dashboard_widget_c59524b793b4d7100195f85bdd03d643</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">745d10b79374d7100195f85bdd03d630</canvas><component display_value="List">7ff373544303121093711347efb8f23c</component><component_props>{"metrics":[{"aggregateFunction":"COUNT","axisId":"primary","dataSource":"dGFibGVpbmNpZGVudDE3MzYzNjA0MzU5NjM=","id":"ZEdGaWJHVnBibU5wWkdWdWRERTNNell6TmpBME16VTVOak09MTczNjM2MDQzNjgwMQ==","numberFormat":{"customFormat":false}}],"showHeader":true,"wrapTitle":false,"showHeaderSeparator":false,"contextMenuActions":[],"headingLevel":2,"limit":10,"columnLimit":0,"maxCharLimit":40,"columnPreferenceKey":"","showPersonalization":false,"hideDotwalk":false,"showColumnReorder":true,"showColumnGrouping":true,"showColumnResizing":true,"showColumnFiltering":false,"showColumnSorting":true,"parFilter":"","allowAdditionalGroupByPerMetric":false,"groupBy":[],"sortBy":null,"sortByOrder":"ORDERBY","followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableCustomEmptyState":false,"componentId":"1w5n9w9x","emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","filterConfigurations":[],"columns":"number,short_description,requested_for,course_cost_eur,approval,state","table":"x_2138903_traini_0_training_request","groupByField":"","showLinks":true,"wrapCellContent":"useLineBreaksUserPref","showViewAll":false,"showRecordCount":false,"showInlineEditing":true,"allowListPagination":true,"fetchHighlightedValues":true,"highlightedValueConfigId":"","lineClamp":1,"headerTitleAlignment":"start","headerTitle":"Active training request details","showBorder":true,"showExportOption":true,"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Training Request","sourceType":"table","tableOrViewName":"x_2138903_traini_0_training_request","filterQuery":"active=true","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4XzIxMzg5MDNfdHJhaW5pXzBfdHJhaW5pbmdfcmVxdWVzdDE3OTYyOTM1MzkxOTU=","dataCategories":["trend","group","simple"]}],"bareBorder":false,"additionalGroupByConfig":[],"showAdditionalGroupBySelector":false}</component_props><h>17</h><name/><required_translations>[{"comment":"","message":"No data available.","code":"PAR_DASHBOARD.745d10b79374d7100195f85bdd03d630.c59524b793b4d7100195f85bdd03d643"},{"comment":"","message":"There are no scores available for the selected criteria. Contact your admin for more info.","code":"PAR_DASHBOARD.745d10b79374d7100195f85bdd03d630.c59524b793b4d7100195f85bdd03d643"},{"comment":"","message":"Active training request details","code":"PAR_DASHBOARD.745d10b79374d7100195f85bdd03d630.c59524b793b4d7100195f85bdd03d643"},{"comment":"","message":"Training Request","code":"PAR_DASHBOARD.745d10b79374d7100195f85bdd03d630.c59524b793b4d7100195f85bdd03d643"}]</required_translations><stored_component/><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-03 10:31:56</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>c59524b793b4d7100195f85bdd03d643</sys_id><sys_mod_count>2</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Training Requests" source="x_2138903_traini_0">003602f9937c17100195f85bdd03d6da</sys_package><sys_policy/><sys_scope display_value="Training Requests">003602f9937c17100195f85bdd03d6da</sys_scope><sys_update_name>par_dashboard_widget_c59524b793b4d7100195f85bdd03d643</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-03 10:35:17</sys_updated_on><visualization/><w>40</w><widget_props>{"headerTitle":"Active training request details"}</widget_props><x>0</x><y>12</y></par_dashboard_widget></record_update>]]></payload>
+<payload_hash>-117131078</payload_hash>
+<remote_update_set display_value="Training Requests - Phase 3 - Analytics Dashboard 2">bdf8643f93b4d7100195f85bdd03d647</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 10:46:44</sys_created_on>
+<sys_id>75f8643f93b4d7100195f85bdd03d64a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a23b8069da0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 10:46:44</sys_updated_on>
+<table/>
+<target_name/>
+<type>PAR Dashboard Widget</type>
+<update_domain>global</update_domain>
+<update_guid>cc3860fb35b4d710329293459a418c9a</update_guid>
+<update_guid_history>cc3860fb35b4d710329293459a418c9a:-117131078,c256a8f79cb4d710802c0af023143680:-117131078,2416a4771c74d7105b6628dde92a9d2a:-1549947330,c19524b73eb4d71051a075c378a9cd46:-828340093</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Training Requests">003602f9937c17100195f85bdd03d6da</application>
+<category>customer</category>
+<comments/>
+<name>sys_metadata_link_7c5d10b79374d7100195f85bdd03d61f</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_metadata_link"&gt;&lt;sys_metadata_link action="INSERT_OR_UPDATE"&gt;&lt;directory&gt;update&lt;/directory&gt;&lt;documentkey&gt;b05d10b79374d7100195f85bdd03d616&lt;/documentkey&gt;&lt;payload&gt;&lt;![CDATA[&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="par_dashboard_user_metadata"&gt;&lt;par_dashboard_user_metadata action="INSERT_OR_UPDATE"&gt;&lt;background_color/&gt;&lt;cache_expiration_time&gt;0&lt;/cache_expiration_time&gt;&lt;card_bg_image/&gt;&lt;created_by_user display_value="System Administrator"&gt;6816f79cc0a8016401c5a33be04be441&lt;/created_by_user&gt;&lt;created_on&gt;2026-12-03 09:55:53&lt;/created_on&gt;&lt;dashboard display_value="Training Requests Dashboard"&gt;f85ddc779374d7100195f85bdd03d6d7&lt;/dashboard&gt;&lt;edit_locked/&gt;&lt;enable_data_cache&gt;false&lt;/enable_data_cache&gt;&lt;include_custom_insights&gt;true&lt;/include_custom_insights&gt;&lt;include_insight_sentiment&gt;true&lt;/include_insight_sentiment&gt;&lt;include_key_contributors&gt;true&lt;/include_key_contributors&gt;&lt;include_kpi_signals&gt;true&lt;/include_kpi_signals&gt;&lt;include_predictive_target&gt;true&lt;/include_predictive_target&gt;&lt;include_predictive_thresholds&gt;true&lt;/include_predictive_thresholds&gt;&lt;include_process_mining&gt;true&lt;/include_process_mining&gt;&lt;include_severity&gt;true&lt;/include_severity&gt;&lt;include_target&gt;true&lt;/include_target&gt;&lt;include_thresholds&gt;true&lt;/include_thresholds&gt;&lt;include_trends&gt;true&lt;/include_trends&gt;&lt;include_widget_notification&gt;true&lt;/include_widget_notification&gt;&lt;last_deactivated_on/&gt;&lt;last_updated_on&gt;2026-12-03 09:55:53&lt;/last_updated_on&gt;&lt;po_project_id_list/&gt;&lt;refresh_information&gt;false&lt;/refresh_information&gt;&lt;refresh_interval/&gt;&lt;requested_by_user/&gt;&lt;schedule_repetition&gt;false&lt;/schedule_repetition&gt;&lt;show_ai_insights_panel&gt;true&lt;/show_ai_insights_panel&gt;&lt;show_ai_summary&gt;true&lt;/show_ai_summary&gt;&lt;show_insights_panel&gt;true&lt;/show_insights_panel&gt;&lt;sys_class_name&gt;par_dashboard_user_metadata&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-03 09:55:53&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;b05d10b79374d7100195f85bdd03d616&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Training Requests" source="x_2138903_traini_0"&gt;003602f9937c17100195f85bdd03d6da&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Training Requests"&gt;003602f9937c17100195f85bdd03d6da&lt;/sys_scope&gt;&lt;sys_update_name&gt;par_dashboard_user_metadata_b05d10b79374d7100195f85bdd03d616&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-03 09:55:53&lt;/sys_updated_on&gt;&lt;updated_by_user display_value="System Administrator"&gt;6816f79cc0a8016401c5a33be04be441&lt;/updated_by_user&gt;&lt;use_custom_tab_colors&gt;false&lt;/use_custom_tab_colors&gt;&lt;widgets_margin&gt;$now-global-space--sm&lt;/widgets_margin&gt;&lt;/par_dashboard_user_metadata&gt;&lt;/record_update&gt;]]&gt;&lt;/payload&gt;&lt;sys_class_name&gt;sys_metadata_link&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-03 09:55:53&lt;/sys_created_on&gt;&lt;sys_id&gt;7c5d10b79374d7100195f85bdd03d61f&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package display_value="Training Requests" source="x_2138903_traini_0"&gt;003602f9937c17100195f85bdd03d6da&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Training Requests"&gt;003602f9937c17100195f85bdd03d6da&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_metadata_link_7c5d10b79374d7100195f85bdd03d61f&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-03 09:55:53&lt;/sys_updated_on&gt;&lt;tablename&gt;par_dashboard_user_metadata&lt;/tablename&gt;&lt;/sys_metadata_link&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1066010814</payload_hash>
+<remote_update_set display_value="Training Requests - Phase 3 - Analytics Dashboard 2">bdf8643f93b4d7100195f85bdd03d647</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 10:46:44</sys_created_on>
+<sys_id>79f8643f93b4d7100195f85bdd03d64b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a23b54f5530000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 10:46:44</sys_updated_on>
+<table/>
+<target_name/>
+<type>Metadata Snapshot</type>
+<update_domain>global</update_domain>
+<update_guid>745d10b72574d71009c7a9c414e58023</update_guid>
+<update_guid_history>745d10b72574d71009c7a9c414e58023:-1066010814</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Training Requests">003602f9937c17100195f85bdd03d6da</application>
+<category>customer</category>
+<comments/>
+<name>par_dashboard_f85ddc779374d7100195f85bdd03d6d7</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard"><par_dashboard action="INSERT_OR_UPDATE"><active>true</active><base_dashboard/><certified>false</certified><description>Track active training requests and approval outcomes.</description><experience/><grid>48</grid><name>Training Requests Dashboard</name><ready_to_migrate>Not Applicable</ready_to_migrate><sys_class_name>par_dashboard</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-03 09:55:52</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>f85ddc779374d7100195f85bdd03d6d7</sys_id><sys_mod_count>9</sys_mod_count><sys_name>Training Requests Dashboard</sys_name><sys_overrides/><sys_package display_value="Training Requests" source="x_2138903_traini_0">003602f9937c17100195f85bdd03d6da</sys_package><sys_policy/><sys_scope display_value="Training Requests">003602f9937c17100195f85bdd03d6da</sys_scope><sys_update_name>par_dashboard_f85ddc779374d7100195f85bdd03d6d7</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-03 10:35:17</sys_updated_on><sys_ux_app_config/><sys_ux_app_route/><sys_ux_macroponent/><sys_ux_screen/><sys_ux_screen_type/></par_dashboard></record_update>]]></payload>
+<payload_hash>526598020</payload_hash>
+<remote_update_set display_value="Training Requests - Phase 3 - Analytics Dashboard 2">bdf8643f93b4d7100195f85bdd03d647</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 10:46:44</sys_created_on>
+<sys_id>b5f8643f93b4d7100195f85bdd03d649</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a23b80698a0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 10:46:44</sys_updated_on>
+<table/>
+<target_name>Training Requests Dashboard</target_name>
+<type>PAR Dashboard</type>
+<update_domain>global</update_domain>
+<update_guid>403820fb46b4d710c498ad07ecda778e</update_guid>
+<update_guid_history>403820fb46b4d710c498ad07ecda778e:526598020,c213e473d1b4d710a58b777e0eceed2f:526598020</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Training Requests">003602f9937c17100195f85bdd03d6da</application>
+<category>customer</category>
+<comments/>
+<name>par_dashboard_widget_ca13a87393b4d7100195f85bdd03d699</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">745d10b79374d7100195f85bdd03d630</canvas><component display_value="Single score">d24d53f60350de7a652caf3188a46ed2</component><component_props>{"configVersion":"30.0.14","scoreSize":"auto","scoreAlignment":"start","headingPosition":"top","sparklineStyle":"area","scoreIcon":"","iconStyle":"background","showScoreDate":false,"useRelativeScoreTime":false,"showScoreUpdateTime":false,"showZero":true,"wrapElements":false,"colorConfig":{"type":"default"},"newReporting":false,"enableAddZerosAtApi":true,"additionalGroupByConfig":[],"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Training Request","sourceType":"table","tableOrViewName":"x_2138903_traini_0_training_request","filterQuery":"active=true","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4XzIxMzg5MDNfdHJhaW5pXzBfdHJhaW5pbmdfcmVxdWVzdDE3OTYyOTIxNTc0NDM=","dataCategories":["trend","group","simple"]}],"showHeader":true,"supportsTableView":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"lineClamp":1,"headerTitleAlignment":"start","wrapTitle":false,"showHeaderSeparator":false,"contextMenuActions":[],"headerTitle":"Active training requests","headingLevel":2,"showBorder":true,"bareBorder":false,"telemetry":null,"showDataPassthrough":false,"showAdditionalGroupBySelector":false,"allowAdditionalGroupByPerMetric":false,"metrics":[{"dataSource":"dGFibGV4XzIxMzg5MDNfdHJhaW5pXzBfdHJhaW5pbmdfcmVxdWVzdDE3OTYyOTIxNTc0NDM=","id":"644063f4-5942-4800-9d08-e94e9b37ad5d","aggregateFunction":"COUNT","numberFormat":{"customFormat":false},"axisId":"primary"}],"groupBy":null,"filterPerMetric":[],"sortBy":"value","sortByOrder":"desc","trendBy":null,"showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableClickAndStay":false,"showDataTable":false,"enableCustomEmptyState":false,"componentId":"8afff55dbbf338","emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","refreshFrequency":null,"hideDevSettings":false,"configPropModifiers":{},"filterConfigurations":"@state.parFilters","showMaximumRange":false,"allowChangeDateRange":false,"showDateRangeByDefault":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"autoAggregatePeriods":false,"scoreType":null,"showChangeFrom":false,"useCurrentDateForEnd":false,"periodOverPeriod":false,"period":"M","useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true,"showExtendedErrorMessages":true,"dateFormat":"default","showRefresh":true,"showExportOptions":true,"showFilterAsSeparateSeries":false,"userInfo":"@context.session.user","colors":{}}</component_props><h>12</h><name/><required_translations>[{"comment":"","message":"Training Request","code":"PAR_DASHBOARD.745d10b79374d7100195f85bdd03d630.ca13a87393b4d7100195f85bdd03d699"},{"comment":"","message":"Active training requests","code":"PAR_DASHBOARD.745d10b79374d7100195f85bdd03d630.ca13a87393b4d7100195f85bdd03d699"},{"comment":"","message":"No data available.","code":"PAR_DASHBOARD.745d10b79374d7100195f85bdd03d630.ca13a87393b4d7100195f85bdd03d699"},{"comment":"","message":"There are no scores available for the selected criteria. Contact your admin for more info.","code":"PAR_DASHBOARD.745d10b79374d7100195f85bdd03d630.ca13a87393b4d7100195f85bdd03d699"}]</required_translations><stored_component/><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-03 10:21:06</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>ca13a87393b4d7100195f85bdd03d699</sys_id><sys_mod_count>1</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Training Requests" source="x_2138903_traini_0">003602f9937c17100195f85bdd03d6da</sys_package><sys_policy/><sys_scope display_value="Training Requests">003602f9937c17100195f85bdd03d6da</sys_scope><sys_update_name>par_dashboard_widget_ca13a87393b4d7100195f85bdd03d699</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-03 10:31:56</sys_updated_on><visualization/><w>11</w><widget_props>{"filterPerMetric":[],"refreshFrequency":null,"headerTitle":"Active training requests"}</widget_props><x>0</x><y>0</y></par_dashboard_widget></record_update>]]></payload>
+<payload_hash>-171169347</payload_hash>
+<remote_update_set display_value="Training Requests - Phase 3 - Analytics Dashboard 2">bdf8643f93b4d7100195f85bdd03d647</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 10:46:44</sys_created_on>
+<sys_id>b9f8643f93b4d7100195f85bdd03d64a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a23b8069ee0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 10:46:44</sys_updated_on>
+<table/>
+<target_name/>
+<type>PAR Dashboard Widget</type>
+<update_domain>global</update_domain>
+<update_guid>443860fbdfb4d710b51f43e5606b669d</update_guid>
+<update_guid_history>443860fbdfb4d710b51f43e5606b669d:-171169347,8d9524b7ceb4d71010353c661acc9440:-171169347,9613a87336b4d710ad71ce654944279f:1173284095</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Training Requests">003602f9937c17100195f85bdd03d6da</application>
+<category>customer</category>
+<comments/>
+<name>sys_metadata_link_d03860fb93b4d7100195f85bdd03d6b3</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_metadata_link"&gt;&lt;sys_metadata_link action="INSERT_OR_UPDATE"&gt;&lt;directory&gt;update&lt;/directory&gt;&lt;documentkey&gt;345ddc779374d7100195f85bdd03d6dc&lt;/documentkey&gt;&lt;payload&gt;&lt;![CDATA[&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="par_dashboard_permission"&gt;&lt;par_dashboard_permission action="INSERT_OR_UPDATE"&gt;&lt;can_read&gt;true&lt;/can_read&gt;&lt;can_share&gt;true&lt;/can_share&gt;&lt;can_write&gt;true&lt;/can_write&gt;&lt;dashboard display_value="Training Requests Dashboard"&gt;f85ddc779374d7100195f85bdd03d6d7&lt;/dashboard&gt;&lt;group/&gt;&lt;owner&gt;true&lt;/owner&gt;&lt;role/&gt;&lt;sys_class_name&gt;par_dashboard_permission&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-03 09:55:53&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;345ddc779374d7100195f85bdd03d6dc&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;f85ddc779374d7100195f85bdd03d6d7&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Training Requests" source="x_2138903_traini_0"&gt;003602f9937c17100195f85bdd03d6da&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Training Requests"&gt;003602f9937c17100195f85bdd03d6da&lt;/sys_scope&gt;&lt;sys_update_name&gt;par_dashboard_permission_345ddc779374d7100195f85bdd03d6dc&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-03 09:55:53&lt;/sys_updated_on&gt;&lt;user display_value="System Administrator"&gt;6816f79cc0a8016401c5a33be04be441&lt;/user&gt;&lt;/par_dashboard_permission&gt;&lt;/record_update&gt;]]&gt;&lt;/payload&gt;&lt;sys_class_name&gt;sys_metadata_link&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-03 10:43:21&lt;/sys_created_on&gt;&lt;sys_id&gt;d03860fb93b4d7100195f85bdd03d6b3&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;Training Requests Dashboard&lt;/sys_name&gt;&lt;sys_package display_value="Training Requests" source="x_2138903_traini_0"&gt;003602f9937c17100195f85bdd03d6da&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Training Requests"&gt;003602f9937c17100195f85bdd03d6da&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_metadata_link_d03860fb93b4d7100195f85bdd03d6b3&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-03 10:43:21&lt;/sys_updated_on&gt;&lt;tablename&gt;par_dashboard_permission&lt;/tablename&gt;&lt;/sys_metadata_link&gt;&lt;/record_update&gt;</payload>
+<payload_hash>1649199862</payload_hash>
+<remote_update_set display_value="Training Requests - Phase 3 - Analytics Dashboard 2">bdf8643f93b4d7100195f85bdd03d647</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 10:46:44</sys_created_on>
+<sys_id>bdf8643f93b4d7100195f85bdd03d64b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a23b806aea0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 10:46:44</sys_updated_on>
+<table/>
+<target_name>Training Requests Dashboard</target_name>
+<type>Metadata Snapshot</type>
+<update_domain>global</update_domain>
+<update_guid>583860fb01b4d710fccc0078362812b8</update_guid>
+<update_guid_history>583860fb01b4d710fccc0078362812b8:1649199862,1c3860fb5eb4d71047fcea4b7c0e8fb5:1649199862</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Training Requests">003602f9937c17100195f85bdd03d6da</application>
+<category>customer</category>
+<comments/>
+<name>par_dashboard_canvas_745d10b79374d7100195f85bdd03d630</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_canvas"><par_dashboard_canvas action="INSERT_OR_UPDATE"><dashboard display_value="Training Requests Dashboard">f85ddc779374d7100195f85bdd03d6d7</dashboard><dashboard_tab display_value="New Tab 2">3c5d10b79374d7100195f85bdd03d62a</dashboard_tab><layout>[{"sys_id":"c59524b793b4d7100195f85bdd03d643","x":0,"y":12,"w":40,"h":13,"component_id":"7ff373544303121093711347efb8f23c","component_props":"{\"metrics\":[{\"aggregateFunction\":\"COUNT\",\"axisId\":\"primary\",\"dataSource\":\"dGFibGVpbmNpZGVudDE3MzYzNjA0MzU5NjM=\",\"id\":\"ZEdGaWJHVnBibU5wWkdWdWRERTNNell6TmpBME16VTVOak09MTczNjM2MDQzNjgwMQ==\",\"numberFormat\":{\"customFormat\":false}}],\"showHeader\":true,\"wrapTitle\":false,\"showHeaderSeparator\":false,\"contextMenuActions\":[],\"headingLevel\":2,\"limit\":10,\"columnLimit\":0,\"maxCharLimit\":40,\"columnPreferenceKey\":\"\",\"showPersonalization\":false,\"hideDotwalk\":false,\"showColumnReorder\":true,\"showColumnGrouping\":true,\"showColumnResizing\":true,\"showColumnFiltering\":false,\"showColumnSorting\":true,\"parFilter\":\"\",\"allowAdditionalGroupByPerMetric\":false,\"groupBy\":[],\"sortBy\":null,\"sortByOrder\":\"ORDERBY\",\"followFilters\":true,\"showFilterIcon\":true,\"enableRealTimeUpdate\":false,\"enableDrilldown\":true,\"enableCustomEmptyState\":false,\"componentId\":\"1w5n9w9x\",\"emptyStateIllustration\":\"no-data\",\"emptyStateHeading\":\"No data available.\",\"emptyStateHeadingLevel\":3,\"emptyStateContent\":\"There are no scores available for the selected criteria. Contact your admin for more info.\",\"emptyStateAlignment\":\"vertical-centered\",\"filterConfigurations\":[],\"columns\":\"number,short_description,requested_for,course_cost_eur,approval,state\",\"table\":\"x_2138903_traini_0_training_request\",\"groupByField\":\"\",\"showLinks\":true,\"wrapCellContent\":\"useLineBreaksUserPref\",\"showViewAll\":false,\"showRecordCount\":false,\"showInlineEditing\":true,\"allowListPagination\":true,\"fetchHighlightedValues\":true,\"highlightedValueConfigId\":\"\",\"lineClamp\":1,\"headerTitleAlignment\":\"start\",\"headerTitle\":\"Active training request details\",\"showBorder\":true,\"showExportOption\":true,\"dataSources\":[{\"isDatabaseView\":false,\"allowRealTime\":true,\"label\":\"Training Request\",\"sourceType\":\"table\",\"tableOrViewName\":\"x_2138903_traini_0_training_request\",\"filterQuery\":\"active=true\",\"preferredVisualizations\":[\"d24d53f60350de7a652caf3188a46ed2\"],\"id\":\"dGFibGV4XzIxMzg5MDNfdHJhaW5pXzBfdHJhaW5pbmdfcmVxdWVzdDE3OTYyOTM1MzkxOTU=\",\"dataCategories\":[\"trend\",\"group\",\"simple\"]}],\"bareBorder\":false,\"additionalGroupByConfig\":[],\"showAdditionalGroupBySelector\":false,\"showLoadingIndicator\":false,\"parFilterConfig\":[]}","can_edit":true,"widget_props":"{\"headerTitle\":\"Active training request details\"}"},{"sys_id":"ca13a87393b4d7100195f85bdd03d699","x":0,"y":0,"w":11,"h":12,"component_id":"d24d53f60350de7a652caf3188a46ed2","component_props":"{\"configVersion\":\"30.0.14\",\"scoreSize\":\"auto\",\"scoreAlignment\":\"start\",\"headingPosition\":\"top\",\"sparklineStyle\":\"area\",\"scoreIcon\":\"\",\"iconStyle\":\"background\",\"showScoreDate\":false,\"useRelativeScoreTime\":false,\"showScoreUpdateTime\":false,\"showZero\":true,\"wrapElements\":false,\"colorConfig\":{\"type\":\"default\"},\"newReporting\":false,\"enableAddZerosAtApi\":true,\"additionalGroupByConfig\":[],\"dataSources\":[{\"isDatabaseView\":false,\"allowRealTime\":true,\"label\":\"Training Request\",\"sourceType\":\"table\",\"tableOrViewName\":\"x_2138903_traini_0_training_request\",\"filterQuery\":\"active=true\",\"preferredVisualizations\":[\"d24d53f60350de7a652caf3188a46ed2\"],\"id\":\"dGFibGV4XzIxMzg5MDNfdHJhaW5pXzBfdHJhaW5pbmdfcmVxdWVzdDE3OTYyOTIxNTc0NDM=\",\"dataCategories\":[\"trend\",\"group\",\"simple\"]}],\"showHeader\":true,\"supportsTableView\":true,\"showTotalAggregate\":false,\"showSubAggregate\":false,\"showFirstGroupAggregate\":false,\"showSecondGroupAggregate\":false,\"hideMatrixAggregate\":false,\"lineClamp\":1,\"headerTitleAlignment\":\"start\",\"wrapTitle\":false,\"showHeaderSeparator\":false,\"contextMenuActions\":[],\"headerTitle\":\"Active training requests\",\"headingLevel\":2,\"showBorder\":true,\"bareBorder\":false,\"telemetry\":null,\"showDataPassthrough\":false,\"showAdditionalGroupBySelector\":false,\"allowAdditionalGroupByPerMetric\":false,\"metrics\":[{\"dataSource\":\"dGFibGV4XzIxMzg5MDNfdHJhaW5pXzBfdHJhaW5pbmdfcmVxdWVzdDE3OTYyOTIxNTc0NDM=\",\"id\":\"644063f4-5942-4800-9d08-e94e9b37ad5d\",\"aggregateFunction\":\"COUNT\",\"numberFormat\":{\"customFormat\":false},\"axisId\":\"primary\"}],\"groupBy\":null,\"filterPerMetric\":[],\"sortBy\":\"value\",\"sortByOrder\":\"desc\",\"trendBy\":null,\"showChange\":false,\"showChangePercentage\":false,\"showTarget\":false,\"showForecast\":false,\"showForecastRange\":false,\"showTrend\":false,\"showConfidenceBand\":false,\"showGapPercentage\":false,\"showSparkline\":false,\"showMetricLabel\":false,\"showThreshold\":false,\"showComment\":false,\"followFilters\":true,\"showFilterIcon\":true,\"enableRealTimeUpdate\":false,\"enableDrilldown\":true,\"enableClickAndStay\":false,\"showDataTable\":false,\"enableCustomEmptyState\":false,\"componentId\":\"8afff55dbbf338\",\"emptyStateIllustration\":\"no-data\",\"emptyStateHeading\":\"No data available.\",\"emptyStateHeadingLevel\":3,\"emptyStateContent\":\"There are no scores available for the selected criteria. Contact your admin for more info.\",\"emptyStateAlignment\":\"vertical-centered\",\"refreshFrequency\":null,\"hideDevSettings\":false,\"configPropModifiers\":{},\"filterConfigurations\":\"@state.parFilters\",\"showMaximumRange\":false,\"allowChangeDateRange\":false,\"showDateRangeByDefault\":false,\"applyDateRange\":false,\"numberOfPeriods\":3,\"showAbsolutePeriod\":false,\"autoAggregatePeriods\":false,\"scoreType\":null,\"showChangeFrom\":false,\"useCurrentDateForEnd\":false,\"periodOverPeriod\":false,\"period\":\"M\",\"useDataCache\":false,\"cacheExpirationTime\":0,\"showCacheTime\":true,\"showExtendedErrorMessages\":true,\"dateFormat\":\"default\",\"showRefresh\":true,\"showExportOptions\":true,\"showFilterAsSeparateSeries\":false,\"userInfo\":\"@context.session.user\",\"colors\":{},\"showLoadingIndicator\":false,\"sharedContext\":{},\"refreshRequest\":\"\"}","can_edit":true,"widget_props":"{\"filterPerMetric\":[],\"refreshFrequency\":null,\"headerTitle\":\"Active training requests\"}"},{"sys_id":"d213a87393b4d7100195f85bdd03d6a1","x":11,"y":0,"w":12,"h":12,"component_id":"23051643b7e03010097cb81cde11a910","component_props":"{\"configVersion\":\"30.0.14\",\"chartVariation\":\"stacked\",\"yAxisPosition\":\"bottom\",\"yAxisShowGrid\":true,\"xAxisWrapLabels\":false,\"xAxisMaxLabelSize\":100,\"showClosestSeriesOnHover\":true,\"xAxisTruncationType\":\"end\",\"yAxisStyle\":\"clean\",\"showLegend\":true,\"showLegendValue\":false,\"legendPosition\":\"bottom\",\"legendHorizontalAlignment\":\"center\",\"legendExpandToFit\":false,\"showDataLabels\":false,\"dataLabelPosition\":\"middle\",\"showStackedValues\":\"none\",\"showOverlappingLabels\":false,\"showPercentageOfTotalInTooltip\":true,\"yAxisHidden\":false,\"xAxisHidden\":false,\"colorConfig\":{\"type\":\"default\"},\"newReporting\":false,\"enableAddZerosAtApi\":true,\"additionalGroupByConfig\":[],\"dataSources\":[{\"isDatabaseView\":false,\"allowRealTime\":true,\"label\":\"Training Request\",\"sourceType\":\"table\",\"tableOrViewName\":\"x_2138903_traini_0_training_request\",\"preferredVisualizations\":[\"d24d53f60350de7a652caf3188a46ed2\"],\"id\":\"dGFibGV4XzIxMzg5MDNfdHJhaW5pXzBfdHJhaW5pbmdfcmVxdWVzdDE3OTYyOTMyMTk0ODU=\",\"dataCategories\":[\"trend\",\"group\",\"simple\"]}],\"showHeader\":true,\"supportsTableView\":true,\"showTotalAggregate\":false,\"showSubAggregate\":false,\"showFirstGroupAggregate\":false,\"showSecondGroupAggregate\":false,\"hideMatrixAggregate\":false,\"lineClamp\":1,\"headerTitleAlignment\":\"start\",\"wrapTitle\":false,\"showHeaderSeparator\":false,\"contextMenuActions\":[],\"headerTitle\":\"Training requests by approval status\",\"headingLevel\":2,\"showBorder\":true,\"bareBorder\":false,\"telemetry\":null,\"showDataPassthrough\":false,\"showAdditionalGroupBySelector\":false,\"allowAdditionalGroupByPerMetric\":false,\"metrics\":[{\"dataSource\":\"dGFibGV4XzIxMzg5MDNfdHJhaW5pXzBfdHJhaW5pbmdfcmVxdWVzdDE3OTYyOTMyMTk0ODU=\",\"id\":\"8c9ac34e-d1ad-40bf-b43b-9d992f64c64e\",\"aggregateFunction\":\"COUNT\",\"numberFormat\":{\"customFormat\":false},\"axisId\":\"primary\"}],\"groupBy\":[{\"groupBy\":[{\"dataSource\":\"dGFibGV4XzIxMzg5MDNfdHJhaW5pXzBfdHJhaW5pbmdfcmVxdWVzdDE3OTYyOTMyMTk0ODU=\",\"groupByField\":\"approval\",\"isRange\":false,\"isChoice\":true,\"isPaBucket\":false}],\"maxNumberOfGroups\":10,\"numberOfGroupsBasedOn\":\"NO_OF_GROUP_BASED_ON_PER_METRIC\",\"showOthers\":false,\"disableRanges\":false}],\"filterPerMetric\":[],\"sortBy\":\"value\",\"sortByOrder\":\"desc\",\"trendBy\":null,\"showChange\":false,\"showChangePercentage\":false,\"showTarget\":false,\"showForecast\":false,\"showForecastRange\":false,\"showTrend\":false,\"showConfidenceBand\":false,\"showGapPercentage\":false,\"showSparkline\":false,\"showMetricLabel\":false,\"showThreshold\":false,\"showComment\":false,\"followFilters\":true,\"showFilterIcon\":true,\"enableRealTimeUpdate\":false,\"enableDrilldown\":true,\"enableClickAndStay\":false,\"showDataTable\":false,\"enableCustomEmptyState\":false,\"componentId\":\"029fdb82fc14f\",\"emptyStateIllustration\":\"no-data\",\"emptyStateHeading\":\"No data available.\",\"emptyStateHeadingLevel\":3,\"emptyStateContent\":\"There are no scores available for the selected criteria. Contact your admin for more info.\",\"emptyStateAlignment\":\"vertical-centered\",\"refreshFrequency\":null,\"hideDevSettings\":false,\"configPropModifiers\":{},\"filterConfigurations\":\"@state.parFilters\",\"showMaximumRange\":false,\"allowChangeDateRange\":false,\"showDateRangeByDefault\":false,\"applyDateRange\":false,\"numberOfPeriods\":3,\"showAbsolutePeriod\":false,\"autoAggregatePeriods\":false,\"scoreType\":null,\"showChangeFrom\":\"previous\",\"useCurrentDateForEnd\":false,\"periodOverPeriod\":false,\"period\":\"M\",\"useDataCache\":false,\"cacheExpirationTime\":0,\"showCacheTime\":true,\"showExtendedErrorMessages\":true,\"dateFormat\":\"default\",\"showRefresh\":true,\"showExportOptions\":true,\"showFilterAsSeparateSeries\":false,\"userInfo\":\"@context.session.user\",\"colors\":{},\"selectedElements\":[],\"showLoadingIndicator\":false,\"sharedContext\":{},\"refreshRequest\":\"\"}","can_edit":true,"widget_props":"{\"filterPerMetric\":[],\"refreshFrequency\":null,\"headerTitle\":\"Training requests by approval status\"}"}]</layout><sys_class_name>par_dashboard_canvas</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-03 09:55:53</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>745d10b79374d7100195f85bdd03d630</sys_id><sys_mod_count>3</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Training Requests" source="x_2138903_traini_0">003602f9937c17100195f85bdd03d6da</sys_package><sys_policy/><sys_scope display_value="Training Requests">003602f9937c17100195f85bdd03d6da</sys_scope><sys_update_name>par_dashboard_canvas_745d10b79374d7100195f85bdd03d630</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-03 10:35:17</sys_updated_on></par_dashboard_canvas></record_update>]]></payload>
+<payload_hash>2009866062</payload_hash>
+<remote_update_set display_value="Training Requests - Phase 3 - Analytics Dashboard 2">bdf8643f93b4d7100195f85bdd03d647</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 10:46:44</sys_created_on>
+<sys_id>f1f8643f93b4d7100195f85bdd03d648</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a23b8069bd0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 10:46:44</sys_updated_on>
+<table/>
+<target_name/>
+<type>PAR Dashboard Page Canvas</type>
+<update_domain>global</update_domain>
+<update_guid>443860fb2eb4d710d4e53976fcbb2798</update_guid>
+<update_guid_history>443860fb2eb4d710d4e53976fcbb2798:2009866062,0256a8f777b4d710582fcd196782da86:2009866062,2c16a0f79bb4d710c4a183583398168c:1889962729,099524b7cdb4d710161122e83466624c:-226951294,f85d10b75f74d7101cac067b3d7e1332:1819712716</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Training Requests">003602f9937c17100195f85bdd03d6da</application>
+<category>customer</category>
+<comments/>
+<name>par_dashboard_tab_3c5d10b79374d7100195f85bdd03d62a</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_tab"><par_dashboard_tab action="INSERT_OR_UPDATE"><active>true</active><background_color/><dashboard display_value="Training Requests Dashboard">f85ddc779374d7100195f85bdd03d6d7</dashboard><name>New Tab 2</name><order>0</order><sys_class_name>par_dashboard_tab</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-03 09:55:53</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>3c5d10b79374d7100195f85bdd03d62a</sys_id><sys_mod_count>0</sys_mod_count><sys_name>New Tab 2</sys_name><sys_overrides/><sys_package display_value="Training Requests" source="x_2138903_traini_0">003602f9937c17100195f85bdd03d6da</sys_package><sys_policy/><sys_scope display_value="Training Requests">003602f9937c17100195f85bdd03d6da</sys_scope><sys_update_name>par_dashboard_tab_3c5d10b79374d7100195f85bdd03d62a</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-03 09:55:53</sys_updated_on></par_dashboard_tab></record_update>]]></payload>
+<payload_hash>-1707403027</payload_hash>
+<remote_update_set display_value="Training Requests - Phase 3 - Analytics Dashboard 2">bdf8643f93b4d7100195f85bdd03d647</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 10:46:44</sys_created_on>
+<sys_id>f9f8643f93b4d7100195f85bdd03d649</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a23b8069a00000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 10:46:44</sys_updated_on>
+<table/>
+<target_name>New Tab 2</target_name>
+<type>PAR Dashboard Tab</type>
+<update_domain>global</update_domain>
+<update_guid>883820fb61b4d71096fce6aec79c7590</update_guid>
+<update_guid_history>883820fb61b4d71096fce6aec79c7590:-1707403027,f45d10b7bb74d71004d32a9c393ed32e:-1707403027</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Training Requests">003602f9937c17100195f85bdd03d6da</application>
+<category>customer</category>
+<comments/>
+<name>par_dashboard_widget_d213a87393b4d7100195f85bdd03d6a1</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">745d10b79374d7100195f85bdd03d630</canvas><component display_value="Vertical bar">23051643b7e03010097cb81cde11a910</component><component_props>{"configVersion":"30.0.14","chartVariation":"stacked","yAxisPosition":"bottom","yAxisShowGrid":true,"xAxisWrapLabels":false,"xAxisMaxLabelSize":100,"showClosestSeriesOnHover":true,"xAxisTruncationType":"end","yAxisStyle":"clean","showLegend":true,"showLegendValue":false,"legendPosition":"bottom","legendHorizontalAlignment":"center","legendExpandToFit":false,"showDataLabels":false,"dataLabelPosition":"middle","showStackedValues":"none","showOverlappingLabels":false,"showPercentageOfTotalInTooltip":true,"yAxisHidden":false,"xAxisHidden":false,"colorConfig":{"type":"default"},"newReporting":false,"enableAddZerosAtApi":true,"additionalGroupByConfig":[],"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Training Request","sourceType":"table","tableOrViewName":"x_2138903_traini_0_training_request","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4XzIxMzg5MDNfdHJhaW5pXzBfdHJhaW5pbmdfcmVxdWVzdDE3OTYyOTMyMTk0ODU=","dataCategories":["trend","group","simple"]}],"showHeader":true,"supportsTableView":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"lineClamp":1,"headerTitleAlignment":"start","wrapTitle":false,"showHeaderSeparator":false,"contextMenuActions":[],"headerTitle":"Training requests by approval status","headingLevel":2,"showBorder":true,"bareBorder":false,"telemetry":null,"showDataPassthrough":false,"showAdditionalGroupBySelector":false,"allowAdditionalGroupByPerMetric":false,"metrics":[{"dataSource":"dGFibGV4XzIxMzg5MDNfdHJhaW5pXzBfdHJhaW5pbmdfcmVxdWVzdDE3OTYyOTMyMTk0ODU=","id":"8c9ac34e-d1ad-40bf-b43b-9d992f64c64e","aggregateFunction":"COUNT","numberFormat":{"customFormat":false},"axisId":"primary"}],"groupBy":[{"groupBy":[{"dataSource":"dGFibGV4XzIxMzg5MDNfdHJhaW5pXzBfdHJhaW5pbmdfcmVxdWVzdDE3OTYyOTMyMTk0ODU=","groupByField":"approval","isRange":false,"isChoice":true,"isPaBucket":false}],"maxNumberOfGroups":10,"numberOfGroupsBasedOn":"NO_OF_GROUP_BASED_ON_PER_METRIC","showOthers":false,"disableRanges":false}],"filterPerMetric":[],"sortBy":"value","sortByOrder":"desc","trendBy":null,"showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableClickAndStay":false,"showDataTable":false,"enableCustomEmptyState":false,"componentId":"029fdb82fc14f","emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","refreshFrequency":null,"hideDevSettings":false,"configPropModifiers":{},"filterConfigurations":"@state.parFilters","showMaximumRange":false,"allowChangeDateRange":false,"showDateRangeByDefault":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"autoAggregatePeriods":false,"scoreType":null,"showChangeFrom":"previous","useCurrentDateForEnd":false,"periodOverPeriod":false,"period":"M","useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true,"showExtendedErrorMessages":true,"dateFormat":"default","showRefresh":true,"showExportOptions":true,"showFilterAsSeparateSeries":false,"userInfo":"@context.session.user","colors":{}}</component_props><h>12</h><name/><required_translations>[{"comment":"","message":"Training Request","code":"PAR_DASHBOARD.745d10b79374d7100195f85bdd03d630.d213a87393b4d7100195f85bdd03d6a1"},{"comment":"","message":"Training requests by approval status","code":"PAR_DASHBOARD.745d10b79374d7100195f85bdd03d630.d213a87393b4d7100195f85bdd03d6a1"},{"comment":"","message":"No data available.","code":"PAR_DASHBOARD.745d10b79374d7100195f85bdd03d630.d213a87393b4d7100195f85bdd03d6a1"},{"comment":"","message":"There are no scores available for the selected criteria. Contact your admin for more info.","code":"PAR_DASHBOARD.745d10b79374d7100195f85bdd03d630.d213a87393b4d7100195f85bdd03d6a1"}]</required_translations><stored_component/><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-03 10:21:06</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>d213a87393b4d7100195f85bdd03d6a1</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Training Requests" source="x_2138903_traini_0">003602f9937c17100195f85bdd03d6da</sys_package><sys_policy/><sys_scope display_value="Training Requests">003602f9937c17100195f85bdd03d6da</sys_scope><sys_update_name>par_dashboard_widget_d213a87393b4d7100195f85bdd03d6a1</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-03 10:21:06</sys_updated_on><visualization/><w>12</w><widget_props>{"filterPerMetric":[],"refreshFrequency":null,"headerTitle":"Training requests by approval status"}</widget_props><x>11</x><y>0</y></par_dashboard_widget></record_update>]]></payload>
+<payload_hash>1785895810</payload_hash>
+<remote_update_set display_value="Training Requests - Phase 3 - Analytics Dashboard 2">bdf8643f93b4d7100195f85bdd03d647</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 10:46:44</sys_created_on>
+<sys_id>fdf8643f93b4d7100195f85bdd03d64a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a23b806a030000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 10:46:44</sys_updated_on>
+<table/>
+<target_name/>
+<type>PAR Dashboard Widget</type>
+<update_domain>global</update_domain>
+<update_guid>c83860fbbbb4d71082b4cbd4477a6f9f</update_guid>
+<update_guid_history>c83860fbbbb4d71082b4cbd4477a6f9f:1785895810,de13a873bfb4d7100befa72f8324b5a3:1785895810</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+</unload>
