@@ -43,5 +43,6 @@ Apply the update sets in this order:
 
 1. **Foundation and approval** — creates the Training Request table, fields, access controls and initial approval flow.
 2. **Enrolment and fulfilment** — adds the enrolment subflow and updates the main flow to handle approved and rejected requests.
+3. **Analytics dashboard** — adds a dashboard that counts active training requests, groups all requests by approval status, and lists the active requests with their course costs and approval details.
 
 The workflow was tested in the development instance. Installation in a separate instance has not yet been tested.
